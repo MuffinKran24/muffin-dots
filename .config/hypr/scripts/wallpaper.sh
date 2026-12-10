@@ -59,7 +59,7 @@ element {
   border-radius: 8px;
 }
 element-icon {
-  size: 160px;
+  size: 200px;
   horizontal-align: 0.5;
 }
 element-text {
@@ -72,7 +72,7 @@ listview {
 }
 '
 
-SELECTED_FILE=$(printf "%b" "$ROFI_INPUT" | rofi -dmenu -i -p "Select Wallpaper" -theme-str "$ROFI_THEME")
+SELECTED_FILE=$(printf "%b" "$ROFI_INPUT" | rofi -dmenu -i -p "Select Wallpaper:" -theme-str "$ROFI_THEME")
 
 if [ -n "$SELECTED_FILE" ]; then
   FULL_PATH="$WALLPAPER_DIR/$SELECTED_FILE"

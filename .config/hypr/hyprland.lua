@@ -42,7 +42,7 @@ hl.config({
     border_size       = 2,
     col = {
       active_border   = "rgba(184, 187, 38, 1)",
-      inactive_border = "rgba(184, 187, 38, 0.5)",
+      inactive_border = "rgba(184, 187, 38, 0.4)",
     },
 
     resize_on_border  = false,
@@ -54,9 +54,8 @@ hl.config({
     rounding          = 14,
     rounding_power    = 2,
 
-    -- the windowrules make most windows opaque so this only affects a selected few
-    active_opacity    = 0.85,
-    inactive_opacity  = 0.80,
+    active_opacity    = 1,
+    inactive_opacity  = 1,
 
     blur = {
       enabled         = true,

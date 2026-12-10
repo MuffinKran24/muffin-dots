@@ -2,6 +2,8 @@ configuration {
   display-drun: "Applications:";
   drun-display-format: "{icon} {name}";
   display-run: "Run:";
+  display-window: "Windows:";
+  window-display-format: "{icon} {name}";
   font: "CaskaydiaCove Nerd Font Medium 13";
   modi: "window,run,drun";
   show-icons: true;

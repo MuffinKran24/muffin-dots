@@ -1,14 +1,4 @@
 hl.window_rule({
-  match = { class = ".*" },
-  opaque = true,
-})
-
-hl.window_rule({
-  match = { class = "md.obsidian.Obsidian" },
-  opaque = false,
-})
-
-hl.window_rule({
   match = { initial_title = "termfilechooser" },
   float = true,
   center = true,
